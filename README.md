@@ -111,7 +111,3 @@ All tunable parameters are at the top of `bot.py` under `# CONFIG`. Key ones:
 | `MAX_DRAWDOWN` | 10% | Total drawdown limit (kills bot) |
 | `SL_M` | 2.0 | Stop loss multiplier (× ATR) |
 | `TP_M` | 3.0 | Take profit multiplier (× ATR) |
-
-## Warning
-
-This is for educational/paper trading purposes. Past backtest results do not guarantee future returns. Never risk money you can't afford to lose.
